@@ -1,0 +1,74 @@
+:root {
+    --laranja: #EB662B;
+    --texto: #05073C;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+
+}
+
+li a {
+    text-decoration: none;
+    font-size: 15px;
+    color: black;
+    padding: 15px;
+}
+
+li {
+    list-style: none;
+}
+
+.caixa-logo {
+    height: 40px;
+    width: 600px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 150px;
+}
+
+#logo {
+    width: 167px;
+    height: 32px;
+}
+
+.search {
+    color: #757575;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+}
+
+.menu {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.cabecalho {
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.login {
+    display: flex;
+    align-items: center;
+    background-color: #EB662B;
+    height: 0px;
+    color: white;
+    border-radius: 22px
+}
+
+.login:hover {
+    width: 50px;
+    height: 20px;
+    transition: 0.5s ease-in-out;
+}

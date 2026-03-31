@@ -1,0 +1,45 @@
+.section-qualidades {
+    margin: auto;
+    width: 1320px;
+    height: 296.38px;
+    color: #05073C;
+}
+
+
+.caixa-titulo {
+    margin-bottom: 50px;
+}
+
+.caixa-icone {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.texto-titulo1 {
+    height: 45px;
+    font-weight: 700;
+    font-size: 30px;
+}
+
+.conteiner-icones {
+    display: flex;
+    flex-direction: row;
+    gap: 100px;
+}
+
+
+
+.strong {
+    font-size: 16.72px;
+    font-weight: 500;
+}
+
+.texto-icone {
+    font-size: 14.88px;
+    font-weight: 400;
+}
+
+.caixa-icone {
+    width: 200px;
+}
