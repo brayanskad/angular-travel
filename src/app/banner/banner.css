@@ -1,0 +1,88 @@
+section {
+    padding: 50px;
+}
+
+.banner {
+    background-image: url('/assets/banner/Section.png');
+    background-repeat: no-repeat;
+    width: 1800px;
+    height: 702.13px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+
+.caixa-texto-banner {
+    height: 130px;
+    width: 700px;
+    color: #ffffff;
+    margin-bottom: 50px;
+}
+
+.texto-banner {
+    font-size: 69px;
+    font-weight: 600;
+    display: flex;
+    justify-content: center;
+}
+
+.texto-banner2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.quadrado-banner {
+    width: 850px;
+    height: 80px;
+    background-color: #E7E6E6;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.caixa-formas {
+    width: 750px;
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    gap: 20px;
+    align-items: center;
+    font-size: 14px;
+    padding: 5px;
+}
+
+.formas {
+    display: flex;
+    flex-direction: column;
+}
+
+.quadrado {
+    width: 50px;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 12px;
+}
+
+.caixa-btn-search {
+    background-color: #EB662B;
+    height: 60px;
+    width: 136.95px;
+    border-radius: 12px;
+    margin: 10px 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.btn-search {
+    border: none;
+    background-color: #EB662B;
+    color: #ffffff;
+    border-radius: 12px;
+    margin-left: 40px;
+}
