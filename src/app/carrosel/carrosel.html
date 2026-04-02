@@ -5,62 +5,17 @@
                     <p class="box-descricao">see all</p>
                 </div>
                 <div class="box-turismo">
-                    <div class="paris">
+
+                    @for (item of tours; track item.pais){
                         
+                    <div class="{{item.pais.toLowerCase()}}">
+                        <img class="box-img" src="assets/carrosel/{{item.img}}" alt="imagem de {{item.pais}}">
                         <div class="caixa-texto-turismo">
-                            <p class="texto-pais">Paris</p>
-                            <p class="texto-tours">100+ Tours</p>
+                            <p class="texto-pais">{{item.pais}}</p>
+                            <p class="texto-tours">{{item.tours}}</p>
                         </div>
                     </div>
-                    <div class="singapura">
-                        
-                        <div class="caixa-texto-turismo">
-                            <p class="texto-pais">Singapura</p>
-                            <p class="texto-tours">300+ Tours</p>
-                        </div>
-                    </div>
-                    <div class="roma">
-                        
-                        <div class="caixa-texto-turismo">
-                            <p class="texto-pais">Roma</p>
-                            <p class="texto-tours">400+ Tours</p>
-                        </div>
-                    </div>
-                    <div class="bangkok">
-                        
-                        <div class="caixa-texto-turismo">
-                            <p class="texto-pais">Bangkok</p>
-                            <p class="texto-tours">100+ Tours</p>
-                        </div>
-                    </div>
-                    <div class="bali">
-                        
-                        <div class="caixa-texto-turismo">
-                            <p class="texto-pais">Bali</p>
-                            <p class="texto-tours">600+ Tours</p>
-                        </div>
-                    </div>
-                    <div class="phuket">
-                        
-                        <div class="caixa-texto-turismo">
-                            <p class="texto-pais">phuket</p>
-                            <p class="texto-tours">200+ Tours</p>
-                        </div>
-                    </div>
-                    <div class="tokyo">
-                        
-                        <div class="caixa-texto-turismo">
-                            <p class="texto-pais">tokyo</p>
-                            <p class="texto-tours">700+ Tours</p>
-                        </div>
-                    </div>
-                    <div class="cappadocia">
-                        
-                        <div class="caixa-texto-turismo">
-                            <p class="texto-pais">cappadocia</p>
-                            <p class="texto-tours">900+ Tours</p>
-                        </div>
-                    </div>
+                    }
                 </div>
             </div>
         </section>

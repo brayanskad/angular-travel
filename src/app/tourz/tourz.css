@@ -1,3 +1,7 @@
+:root {
+    --laranja: #EB662B;
+    --texto: #05073C;
+}
 .section-qualidades {
     margin: auto;
     width: 1320px;
@@ -28,7 +32,10 @@
     gap: 100px;
 }
 
-
+.bi {
+    font-size: 50px;
+    color: #EB662B;
+}
 
 .strong {
     font-size: 16.72px;
