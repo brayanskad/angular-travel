@@ -4,12 +4,13 @@ import { Menu } from './menu/menu';
 import { Banner } from './banner/banner';
 import { Tourz } from "./tourz/tourz";
 import { Carrosel } from "./carrosel/carrosel";
+import { ToursPopular } from "./tours-popular/tours-popular";
 import { Footer } from "./footer/footer";
 
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, Menu, Banner, Tourz, Carrosel, Footer, ],
+  imports: [RouterOutlet, Menu, Banner, Tourz, Carrosel, ToursPopular, Footer],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })

@@ -1,0 +1,82 @@
+.Tours-polular {
+    width: 1320px;
+    height: 940.63px;
+    margin: auto;
+}
+
+.container-tours {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+.caixa-titulo-tours {
+    display: flex;
+    gap: 1000px;
+    align-items: center;
+
+}
+
+.titulo-tours {
+    font-size: 29.41px;
+    font-weight: 700;
+}
+
+.descricao-tours {
+    font-size: 14.3px;
+    font-weight: 400;
+}
+
+.caixa-tours {
+    border: 1px solid black;
+    width: 300px;
+    height: 388.31px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+}
+
+#img-tours {
+    margin: 15px;
+}
+
+.pais-tours {
+    margin-left: 15px;
+    font-size: 12.29px;
+    font-weight: 400;
+}
+
+.local-tours {
+    margin: 15px;
+    font-size: 15.88px;
+    font-weight: 500;
+    width: 220.27px;
+    height: 45px;
+}
+
+.caixa-avaliacoes {
+    display: flex;
+    flex-direction: row;
+    gap: 3px;
+    align-items: center;
+    margin: 15px;
+}
+
+.bi-star-fill {
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.avaliacoes-tours {
+    font-size: 12.49px;
+    font-weight: 400;
+}
+
+.dias-tours {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
