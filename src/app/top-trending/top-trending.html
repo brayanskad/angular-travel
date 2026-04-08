@@ -1,0 +1,41 @@
+<section class="top-trending">
+    <div class="container-trending">
+        <div class="box-txt-trending">
+            <p class="txt-trending">
+                Top Trending
+            </p>
+            <p class="txt-descricao">See all</p>
+        </div>
+        <div class="box-quadrado-trending">
+            @for (item of tours; track item.pais){
+            <div class="quadrado-trending">
+                <div class="tours">
+                    <img src="/assets/{{item.path}}/{{item.img}}" alt="{{item.pais}}" class="img-tours">
+                    <p class="pais-tours">
+                        {{item.pais}}
+                    </p>
+                    <p class="local-tours">
+                        {{item.titulo}}
+                    </p>
+                    <div class="caixa-avaliacoes">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <p class="avaliacoes-tours">
+                            {{item.avaliacoes}}
+                        </p>
+                    </div>
+                    <div class="dias-tours">
+                        <p class="dias">{{item.dias}}</p>
+                        <p class="valor">From <strong>{{item.preco}}</strong></p>
+                    </div>
+                </div>
+            </div>
+        }
+        </div>
+    </div>
+
+
+</section>

@@ -1,0 +1,89 @@
+.top-trending {
+    width: 1530px;
+    margin: auto;
+}
+
+.container-trending {
+    width: 1530px;
+    height: 767.31px;
+    margin: auto;
+    
+    border-radius: 12px;
+    padding: 30px;
+
+}
+
+.box-txt-trending {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.txt-trending {
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.txt-descricao {
+    font-size: 14.3px;
+    font-weight: 400;
+}
+
+.box-quadrado-trending {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    gap: 30px;
+    justify-content: center;
+
+}
+
+.quadrado-trending {
+    border-radius: 12px;
+    width: 300px;
+    height: 412.31px;
+    background-color: #ffffff;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.pais-tours {
+    margin-left: 15px;
+    font-size: 12.29px;
+    font-weight: 400;
+}
+
+.local-tours {
+    margin: 15px;
+    font-size: 15.88px;
+    font-weight: 500;
+    width: 220.27px;
+    height: 45px;
+}
+
+.caixa-avaliacoes {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    margin-left: 15px;
+}
+
+.bi-star-fill {
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.avaliacoes-tours {
+    font-size: 12.49px;
+    font-weight: 400;
+}
+
+.dias-tours {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
